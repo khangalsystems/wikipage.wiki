@@ -286,3 +286,107 @@ console.log(number.toLocaleString('en-US', { style: 'currency', currency: 'USD' 
 ::contentReference[oaicite:0]{index=0}
  ```
 
+```markdown
+## 16. ESLint ашиглан кодыг стандартчлах
+
+### ESLint гэж юу вэ?
+
+ESLint нь JavaScript кодуудыг шинжилж, стандарт болон сайн туршлагыг хангах зорилготой хэрэгсэл юм. Энэ нь алдааг эрт илрүүлж, кодын чанарыг сайжруулдаг.
+
+---
+
+### ESLint суулгах
+
+1. ESLint-ийг суулгах:
+   ```bash
+   npm install eslint --save-dev
+   ```
+
+2. Тохиргооны файл үүсгэх:
+   ```bash
+   npx eslint --init
+   ```
+
+   **Тохиргооны асуултуудын сонголт:**
+   - Ямар төрлийн төсөл дээр ажиллаж байна (JavaScript, TypeScript гэх мэт).
+   - Модулийн системийн сонголт (CommonJS эсвэл ES Modules).
+   - Хаана ажиллуулах вэ (Browser, Node.js).
+   - Кодын стилийг сонгох (Airbnb, Standard, Google).
+   - Форматлах хэрэгсэлтэй ашиглах эсэх (Prettier).
+
+3. Тохиргооны файл `eslintrc.json` эсвэл `eslintrc.js` үүснэ.
+
+   **Жишээ тохиргоо:**
+   ```json
+   {
+       "env": {
+           "browser": true,
+           "es2021": true
+       },
+       "extends": "eslint:recommended",
+       "parserOptions": {
+           "ecmaVersion": 12,
+           "sourceType": "module"
+       },
+       "rules": {
+           "semi": ["error", "always"],
+           "quotes": ["error", "double"]
+       }
+   }
+   ```
+
+---
+
+### ESLint ажиллуулах
+
+**Кодыг шалгах:**
+```bash
+npx eslint your-file.js
+```
+
+**Алдааг автоматаар засах:**
+```bash
+npx eslint your-file.js --fix
+```
+
+---
+
+### Prettier-тэй хамт ашиглах
+
+1. Prettier суулгах:
+   ```bash
+   npm install prettier eslint-config-prettier eslint-plugin-prettier --save-dev
+   ```
+
+2. ESLint тохиргоонд Prettier нэмэх:
+   ```json
+   {
+       "extends": [
+           "eslint:recommended",
+           "plugin:prettier/recommended"
+       ]
+   }
+   ```
+
+3. Prettier-тэй форматын зөрчлийг засах:
+   ```bash
+   npx eslint your-file.js --fix
+   ```
+
+---
+
+### Зөвлөгөө
+
+- Текст редактортоо ESLint залгаас суулгаарай (Visual Studio Code, WebStorm гэх мэт).
+- CI/CD процесст ESLint-ийг нэвтрүүлж, кодын чанарыг автоматаар баталгаажуулна.
+
+**Жишээ код:**
+
+```javascript
+// Буруу:
+let x = "Test";
+
+// Зөв:
+const x = "Test";
+```
+```
