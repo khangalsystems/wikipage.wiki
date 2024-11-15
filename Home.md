@@ -4,7 +4,6 @@
 
 ## Агуулгын жагсаалт
 - [Хэрэглэгчийн гарын авлага](User-Manual)
-- [Кодын стандарт](Coding-Standard)
 - [Түгээмэл асуултууд](FAQ)
 - [Архитектур](Architecture)
 - [UI & UX](UI-UX)
@@ -15,6 +14,7 @@
 - [IoT Баримт бичиг](IoT-Documentation)
 - [Тоног төхөөрөмжийн баримт бичиг](Hardware-Documentation)
 - [Нийтлэг алдааг шийдвэрлэх](Common-Bug-Resolutions)
+- [Кодын стандарт](Coding-Standard)
 
 ---
 
