@@ -232,18 +232,57 @@ let user = createUser("John", 25);
 
 ## 11. Visual Studio дээр GitHub AI суулгана
 
+![image](https://github.com/user-attachments/assets/554bbfca-6ddb-4f2f-a60f-855435861cd3)
+
+
 ---
 
 ## 12. Программын үйл ажиллагааны процессийн диаграм үүсгэж тэрний дагуу программчлах
+
+![image](https://github.com/user-attachments/assets/ca1aa5dc-6be9-41de-8196-a3743196452b)
+
 
 ---
 
 ## 13. Тухайн нэг бодолтын алгоритм үүсгэж тэрний дагуу программчлах
 
+![image](https://github.com/user-attachments/assets/35e5cd45-3dec-4983-82c5-04f55700438a)
+
+
 ---
 
 ## 14. Энгийн Function wait function ямар үед бичих тайлбар ялгаа
 
+```
+// Wait function
+function wait(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+async function example() {
+    console.log("Start");
+    await wait(2000);
+    console.log("End");
+}
+example();
+
+```
+
 ---
 
 ## 15. Текст, тоо, мөнгөний формат
+
+```
+let number = 1234567.89;
+
+// АНУ-ын формат
+console.log(number.toLocaleString('en-US')); // "1,234,567.89"
+
+// Германы формат
+console.log(number.toLocaleString('de-DE')); // "1.234.567,89"
+
+// Мөнгөн тэмдэгттэй
+console.log(number.toLocaleString('en-US', { style: 'currency', currency: 'USD' })); // "$1,234,567.89
+::contentReference[oaicite:0]{index=0}
+ ```
+
