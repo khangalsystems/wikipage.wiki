@@ -286,7 +286,6 @@ console.log(number.toLocaleString('en-US', { style: 'currency', currency: 'USD' 
 ::contentReference[oaicite:0]{index=0}
  ```
 
-```markdown
 ## 16. ESLint ашиглан кодыг стандартчлах
 
 ### ESLint гэж юу вэ?
@@ -388,5 +387,4 @@ let x = "Test";
 
 // Зөв:
 const x = "Test";
-```
 ```
