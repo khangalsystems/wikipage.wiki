@@ -15,6 +15,7 @@
 - [Тоног төхөөрөмжийн баримт бичиг](Hardware-Documentation)
 - [Нийтлэг алдааг шийдвэрлэх](Common-Bug-Resolutions)
 - [Кодын стандарт](Coding-Standard)
+- [Өгөгдлийн сан сэргээх](database-recovery)
 
 ---
 
