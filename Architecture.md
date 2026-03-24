@@ -4,6 +4,7 @@
 
 ## Өндөр түвшний архитектур
 - Системийн бүрэлдэхүүн хэсгүүд болон тэдгээрийн харилцан үйлчлэлийн тайлбар.
+
 [Figma зураг](https://www.figma.com/board/Y8wrMvzTITsUqEGVaBjDTy/smartbilling-server-architecture?node-id=0-1&t=MEciTsqvIgAtwGXc-1)
 
 ## Бүрэлдэхүүн хэсгийн дэлгэрэнгүй
